@@ -2,8 +2,8 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8" />
-  <script>(function(){try{var t=localStorage.getItem("cybespoke-theme");document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
   <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#050508" />
   <title>Websites, apps &amp; SEO (Google search) — Cybespoke Belfast</title>
   <meta name="description" content="We build websites, online shops, phone apps and office tools, safe by default, and help more people find you on Google. Fixed prices, Belfast based." />
   <link rel="canonical" href="https://cybespoke.co.uk/services/build-grow" />
@@ -18,216 +18,474 @@
   <meta name="twitter:title" content="Websites, apps &amp; SEO (Google search) — Cybespoke Belfast" />
   <meta name="twitter:description" content="We build websites, online shops, phone apps and office tools, safe by default, and help more people find you on Google. Fixed prices, Belfast based." />
   <meta name="twitter:image" content="https://cybespoke.co.uk/assets/og-banner.svg" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/files/cybespoke-mark_square_32.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/files/cybespoke-mark_square_180.png" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/css/global.css" />
   <style>
-    :root { --p-from: #2dd4bf; --p-to: #3b82f6; }
-    .svc-hero { position: relative; padding: 160px 0 60px; z-index: 2; overflow: hidden; }
-    .svc-hero__inner { display: grid; grid-template-columns: 1.1fr 1fr; gap: 60px; align-items: center; }
-    @media (max-width: 980px) { .svc-hero__inner { grid-template-columns: 1fr; } .svc-visual { max-width: 300px; } }
-    .svc-eyebrow { display: inline-flex; align-items: center; gap: 10px; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
-    .svc-eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--p-from); box-shadow: 0 0 0 4px color-mix(in srgb, var(--p-from) 18%, transparent); }
-    .svc-hero h1 { font-size: clamp(40px, 6.5vw, 84px); letter-spacing: -0.025em; line-height: 1.04; font-family: "Fraunces", serif; font-weight: 500; margin-top: 22px; }
-    .grad { background: linear-gradient(120deg, var(--p-from), var(--p-to)); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .svc-hero p.lede { margin-top: 22px; max-width: 580px; font-size: 18px; color: var(--muted); line-height: 1.65; }
-    .svc-hero .ctas { display: flex; gap: 14px; margin-top: 30px; flex-wrap: wrap; }
-    .svc-jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
-    .svc-jump a { font-size: 13px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
-    .svc-jump a:hover { color: var(--text); border-color: var(--line-strong); }
-    .svc-visual { position: relative; aspect-ratio: 1; max-width: 480px; margin-inline: auto; width: 100%; }
-    .svc-visual__bg { position: absolute; inset: 0; border-radius: 24px; background: linear-gradient(135deg, var(--p-from), var(--p-to)); opacity: 0.18; filter: blur(40px); }
-    .svc-icon-large { position: absolute; inset: 12%; border-radius: 24px; display: grid; place-items: center; background: linear-gradient(135deg, var(--p-from), var(--p-to)); box-shadow: 0 30px 60px -20px color-mix(in srgb, var(--p-from) 45%, transparent); color: #fff; }
-    .svc-icon-large svg { width: 40%; height: 40%; }
-    .features { padding: 70px 0 10px; position: relative; z-index: 2; scroll-margin-top: 80px; }
-    .features__intro { max-width: 720px; margin-top: 14px; color: var(--muted); font-size: 17px; line-height: 1.65; }
-    .features__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 36px; }
-    @media (max-width: 980px) { .features__grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 640px) { .features__grid { grid-template-columns: 1fr; } }
-    .feature { padding: 28px; border-radius: 18px; border: 1px solid var(--line); background: var(--bg-soft); transition: transform .4s var(--easing-soft), border-color .35s; }
-    .feature:hover { transform: translateY(-4px); border-color: var(--line-strong); }
-    .feature__icon { width: 40px; height: 40px; border-radius: 10px; background: var(--tint-soft); border: 1px solid var(--line); display: grid; place-items: center; color: var(--p-from); margin-bottom: 16px; }
-    .feature__icon svg { width: 20px; height: 20px; }
-    .feature h3 { font-size: 17px; margin-bottom: 8px; font-family: "Inter Tight", sans-serif; font-weight: 600; }
-    .feature p { font-size: 15px; color: var(--muted); line-height: 1.6; }
-    .feature a { color: var(--text); border-bottom: 1px solid var(--line-strong); }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
-    .chips span { font-family: "JetBrains Mono", monospace; font-size: 12px; padding: 5px 10px; border-radius: 8px; border: 1px solid var(--line); color: var(--muted); }
-    .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 36px; counter-reset: step; }
-    .steps.steps--4 { grid-template-columns: repeat(4, 1fr); }
-    @media (max-width: 980px) { .steps, .steps.steps--4 { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 560px) { .steps, .steps.steps--4 { grid-template-columns: 1fr; } }
-    .step { padding: 24px; border-radius: 18px; border: 1px solid var(--line); background: var(--bg-soft); }
-    .step__num { font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--p-from); letter-spacing: 0.1em; }
-    .step h3 { font-size: 18px; margin: 10px 0 6px; font-family: "Inter Tight", sans-serif; font-weight: 600; }
-    .step p { font-size: 14.5px; color: var(--muted); line-height: 1.6; }
-    .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 36px; }
-    @media (max-width: 900px) { .plans { grid-template-columns: 1fr; } }
-    .plan { position: relative; padding: 30px; border-radius: 22px; border: 1px solid var(--line); background: var(--bg-soft); display: flex; flex-direction: column; }
-    .plan--pop { border-color: var(--p-from); box-shadow: 0 24px 60px -30px color-mix(in srgb, var(--p-from) 55%, transparent); }
-    .plan__tag { font-family: "JetBrains Mono", monospace; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
-    .plan--pop .plan__tag { color: var(--p-from); }
-    .plan h3 { font-family: "Fraunces", serif; font-weight: 500; font-size: 28px; margin-top: 10px; }
-    .plan__price { font-size: 22px; font-weight: 600; margin-top: 8px; }
-    .plan__price small { font-size: 14px; font-weight: 400; color: var(--muted); }
-    .plan > p { color: var(--muted); font-size: 15px; line-height: 1.6; margin-top: 12px; }
-    .plan ul { list-style: none; margin: 18px 0 24px; padding: 0; display: grid; gap: 8px; flex: 1; }
-    .plan li { font-size: 14.5px; color: var(--muted); padding-left: 22px; position: relative; }
-    .plan li::before { content: "✓"; position: absolute; left: 0; color: var(--p-from); }
-    .faq { margin-top: 30px; max-width: 820px; }
-    .faq details { border-bottom: 1px solid var(--line); padding: 18px 0; }
-    .faq summary { cursor: pointer; font-weight: 600; font-size: 17px; list-style: none; display: flex; justify-content: space-between; gap: 20px; }
-    .faq summary::-webkit-details-marker { display: none; }
-    .faq summary::after { content: "+"; color: var(--p-from); font-size: 22px; line-height: 1; transition: transform .3s; }
-    .faq details[open] summary::after { transform: rotate(45deg); }
-    .faq details p { margin-top: 10px; color: var(--muted); line-height: 1.7; }
-    .svc-cta { margin: 80px 0 0; padding: 70px 44px; border-radius: 28px; background: radial-gradient(900px 460px at 0% 0%, color-mix(in srgb, var(--p-from) 25%, transparent), transparent 60%), radial-gradient(700px 440px at 100% 100%, color-mix(in srgb, var(--p-to) 22%, transparent), transparent 60%), var(--bg-soft); border: 1px solid var(--line); text-align: center; position: relative; overflow: hidden; }
-    @media (max-width: 560px) { .svc-cta { padding: 48px 22px; } }
-    .svc-cta h2 { max-width: 700px; margin: 0 auto; }
-    .svc-cta p { max-width: 540px; margin: 16px auto 28px; color: var(--muted); }
-    .pager { margin: 80px 0 0; padding: 24px 28px; border: 1px solid var(--line); border-radius: 18px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
-    .pager a { color: var(--muted); font-size: 14px; }
-    .pager a:hover { color: var(--text); }
+    /* ===== Websites, apps & Google: purple / pink phones + lime search ===== */
+    :root {
+      --m-purple: #7c5cff;
+      --m-pink: #ff5d8f;
+      --seo-lime: #a3e635;
+      --seo-green: #22c55e;
+      --seo-amber: #facc15;
+      --pg: var(--m-purple);
+      --pg-2: var(--m-pink);
+    }
+    html, body { background: #0a0814; }
+    ::selection { background: rgba(124, 92, 255, 0.55); }
+
+    /* Soft aurora */
+    body::before {
+      content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background:
+        radial-gradient(700px 500px at 80% 10%, rgba(124,92,255,0.25), transparent 60%),
+        radial-gradient(600px 400px at 0% 90%, rgba(255,93,143,0.18), transparent 60%);
+      animation: auroraShift 14s ease-in-out infinite alternate;
+    }
+    @keyframes auroraShift { from { filter: hue-rotate(0deg); } to { filter: hue-rotate(35deg); } }
+
+    /* ----- Hero ----- */
+    .m-hero { position: relative; z-index: 2; padding: 150px 0 70px; min-height: 100vh; display: flex; align-items: center; }
+    .m-hero__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 60px; align-items: center; }
+    .m-hero h1 {
+      margin-top: 18px; font-size: clamp(40px, 6.2vw, 84px);
+      background: linear-gradient(135deg, #fff, var(--m-purple) 60%, var(--m-pink));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .m-hero h1 .found {
+      background: linear-gradient(90deg, var(--seo-lime), var(--seo-amber));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .m-hero .lede { font-size: 18px; max-width: 520px; margin-top: 24px; line-height: 1.65; }
+    .m-hero .ctas { display: flex; gap: 12px; margin-top: 32px; flex-wrap: wrap; }
+
+    /* Two tilted phones */
+    .stage { position: relative; height: 620px; perspective: 1600px; }
+    .phone {
+      position: absolute; width: 280px; height: 560px; border-radius: 44px; overflow: hidden;
+      background: linear-gradient(180deg, #15101e, #0a0712);
+      border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 50px 80px -30px rgba(124,92,255,0.45), inset 0 0 0 8px #0a0712;
+      transform-style: preserve-3d;
+    }
+    .phone::before {
+      content: ""; position: absolute; top: 14px; left: 50%; transform: translateX(-50%);
+      width: 110px; height: 28px; border-radius: 20px; background: #000; z-index: 5;
+    }
+    .phone__screen { position: absolute; inset: 12px; border-radius: 34px; overflow: hidden; background: linear-gradient(180deg, #1a1330, #0e0a1c); }
+    .phone--1 { left: 12%; top: 30px; transform: rotateY(-12deg) rotateX(6deg) rotateZ(-4deg); animation: float1 6s var(--easing) infinite; }
+    @keyframes float1 {
+      0%, 100% { transform: rotateY(-12deg) rotateX(6deg) rotateZ(-4deg) translateY(0); }
+      50%      { transform: rotateY(-12deg) rotateX(6deg) rotateZ(-4deg) translateY(-12px); }
+    }
+    .phone--2 { right: 0; top: 90px; width: 240px; height: 480px; opacity: 0.94; transform: rotateY(14deg) rotateX(-4deg) rotateZ(5deg); animation: float2 7s var(--easing) infinite; }
+    @keyframes float2 {
+      0%, 100% { transform: rotateY(14deg) rotateX(-4deg) rotateZ(5deg) translateY(0); }
+      50%      { transform: rotateY(14deg) rotateX(-4deg) rotateZ(5deg) translateY(10px); }
+    }
+    .status { display: flex; justify-content: space-between; padding: 18px 24px 8px; font-size: 12px; color: rgba(255,255,255,0.7); }
+    .status .icons { display: flex; gap: 6px; opacity: 0.6; }
+    .status .icons i { width: 4px; height: 4px; border-radius: 50%; background: #fff; display: block; }
+    .app__head { padding: 2px 22px 14px; }
+    .app__greeting { color: rgba(255,255,255,0.5); font-size: 12px; }
+    .app__title { font-family: "Space Grotesk", sans-serif; font-size: 22px; font-weight: 700; color: #fff; margin-top: 4px; }
+    .balance { margin: 0 18px; padding: 16px 18px; border-radius: 18px; color: #fff; background: linear-gradient(135deg, var(--m-purple), var(--m-pink)); box-shadow: 0 20px 40px -10px rgba(124,92,255,0.5); }
+    .balance .label { font-size: 11px; opacity: 0.85; letter-spacing: 0.06em; text-transform: uppercase; }
+    .balance .amount { font-family: "Space Grotesk", sans-serif; font-size: 28px; font-weight: 700; }
+    .feed { padding: 14px 18px 0; display: grid; gap: 8px; }
+    .feed__title { font-size: 12px; color: rgba(255,255,255,0.5); letter-spacing: 0.08em; text-transform: uppercase; }
+    .notif { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 14px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.05); animation: notifIn 0.6s var(--easing) backwards; }
+    .notif:nth-child(2) { animation-delay: 0.2s; }
+    .notif:nth-child(3) { animation-delay: 0.4s; }
+    .notif:nth-child(4) { animation-delay: 0.6s; }
+    @keyframes notifIn { from { transform: translateX(20px); opacity: 0; } to { transform: none; opacity: 1; } }
+    .notif .av { width: 30px; height: 30px; border-radius: 50%; flex-shrink: 0; background: linear-gradient(135deg, var(--m-purple), var(--m-pink)); }
+    .notif .av--b { background: linear-gradient(135deg, #21d4fd, var(--m-purple)); }
+    .notif .av--c { background: linear-gradient(135deg, #ffd166, var(--m-pink)); }
+    .notif .body { flex: 1; min-width: 0; }
+    .notif .name { color: #fff; font-size: 13px; font-weight: 600; }
+    .notif .msg { color: rgba(255,255,255,0.55); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .notif .time { font-size: 10px; color: rgba(255,255,255,0.4); }
+    .tabs { position: absolute; bottom: 24px; left: 16px; right: 16px; padding: 12px; display: flex; justify-content: space-around; background: rgba(255,255,255,0.05); border-radius: 24px; border: 1px solid rgba(255,255,255,0.08); backdrop-filter: blur(10px); }
+    .tabs i { width: 28px; height: 28px; border-radius: 8px; background: rgba(255,255,255,0.06); display: block; }
+    .tabs i.active { background: linear-gradient(135deg, var(--m-purple), var(--m-pink)); }
+    .onb { padding: 30px 22px 0; height: calc(100% - 40px); display: flex; flex-direction: column; }
+    .onb__hero { flex: 1; position: relative; border-radius: 18px; overflow: hidden; background: radial-gradient(circle at 30% 20%, rgba(255,255,255,0.2), transparent 60%), linear-gradient(160deg, var(--m-pink), var(--m-purple)); }
+    .onb__hero::after { content: "✦"; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 72px; color: rgba(255,255,255,0.85); animation: sparkle 3s var(--easing) infinite; }
+    @keyframes sparkle { 0%, 100% { transform: translate(-50%, -50%) rotate(0); } 50% { transform: translate(-50%, -50%) rotate(180deg) scale(1.1); } }
+    .onb__title { font-family: "Space Grotesk", sans-serif; color: #fff; font-size: 22px; font-weight: 700; margin-top: 16px; }
+    .onb__sub { color: rgba(255,255,255,0.55); font-size: 13px; margin-top: 6px; line-height: 1.45; }
+    .onb__btn { margin-top: 18px; padding: 13px; background: #fff; color: #110d20; border-radius: 14px; text-align: center; font-weight: 600; font-size: 14px; }
+    .onb__dots { display: flex; gap: 6px; justify-content: center; margin: 14px 0 18px; }
+    .onb__dots i { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,0.2); display: block; }
+    .onb__dots i.active { background: var(--m-pink); width: 18px; border-radius: 4px; }
+
+    /* ----- Sections ----- */
+    .bg-sec { position: relative; z-index: 2; padding-top: 110px; scroll-margin-top: 70px; }
+    .bg-sec .section-intro { max-width: 640px; }
+
+    /* Swipe cards */
+    .caps__hint { margin-top: 14px; font-size: 14px; color: var(--muted); }
+    .caps__rail {
+      display: grid; grid-auto-flow: column; grid-auto-columns: 320px; gap: 16px;
+      overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+      margin: 26px -4vw 0; padding: 24px 4vw 18px; scroll-padding-inline: 4vw;
+      scrollbar-width: thin; scrollbar-color: rgba(124,92,255,0.5) transparent;
+    }
+    .caps__rail::-webkit-scrollbar { height: 6px; }
+    .caps__rail::-webkit-scrollbar-thumb { background: rgba(124,92,255,0.5); border-radius: 6px; }
+    .caps__rail:focus-visible { outline: 2px solid rgba(124,92,255,0.7); outline-offset: 4px; }
+    @media (pointer: fine) { .caps__rail { cursor: grab; } }
+    .caps__rail.is-dragging { cursor: grabbing; scroll-snap-type: none; user-select: none; }
+    .cap-card {
+      scroll-snap-align: start;
+      padding: 28px; border-radius: 22px; min-height: 290px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255,255,255,0.08);
+      display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+      transition: transform .4s var(--easing), border-color .3s var(--easing);
+    }
+    .cap-card:hover { transform: translateY(-6px); border-color: rgba(124,92,255,0.5); }
+    .cap-card .glyph { width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg, var(--m-purple), var(--m-pink)); box-shadow: 0 14px 30px -12px rgba(124,92,255,0.6); }
+    .cap-card .glyph svg { width: 26px; height: 26px; }
+    .cap-card h3 { margin-top: 18px; }
+    .cap-card p { margin-top: 8px; font-size: 14.5px; line-height: 1.6; }
+    .cap-card p a { color: var(--text); border-bottom: 1px solid rgba(124,92,255,0.6); }
+    .cap-card__num { font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--muted); }
+
+    /* Lime zone: Google search and prices */
+    .seo-zone { position: relative; }
+    .seo-zone::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 0;
+      background:
+        radial-gradient(900px 600px at 85% 6%, rgba(163,230,53,0.10), transparent 60%),
+        radial-gradient(700px 500px at 0% 80%, rgba(250,204,21,0.06), transparent 60%);
+      mask-image: linear-gradient(180deg, transparent, #000 240px, #000 calc(100% - 240px), transparent);
+      -webkit-mask-image: linear-gradient(180deg, transparent, #000 240px, #000 calc(100% - 240px), transparent);
+    }
+    .seo-zone .bg-sec { --pg: var(--seo-lime); --pg-2: var(--seo-amber); }
+    .seo-split { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 60px; align-items: center; }
+
+    /* Fake search results */
+    .serp {
+      position: relative; padding: 24px; border-radius: 18px;
+      background: rgba(255,255,255,0.025); border: 1px solid rgba(163,230,53,0.18);
+      box-shadow: 0 30px 80px -28px rgba(163,230,53,0.18); backdrop-filter: blur(8px);
+    }
+    .serp__bar {
+      display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 999px;
+      background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.06);
+      font-size: 13px; color: var(--muted);
+    }
+    .serp__bar svg { width: 15px; height: 15px; color: var(--seo-lime); flex-shrink: 0; }
+    .serp__results { margin-top: 10px; display: grid; }
+    .serp__result { padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.04); }
+    .serp__result:last-child { border-bottom: 0; }
+    .serp.is-in .serp__result { animation: serpIn 0.6s var(--easing-soft) backwards; }
+    .serp.is-in .serp__result:nth-child(2) { animation-delay: 0.2s; }
+    .serp.is-in .serp__result:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes serpIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .serp__url { font-size: 12px; color: var(--seo-lime); }
+    .serp__title { font-size: 17px; color: var(--text); margin-top: 4px; font-weight: 600; }
+    .serp__title.is-yours { background: linear-gradient(90deg, var(--seo-lime), var(--seo-amber)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .serp__snippet { font-size: 13px; color: var(--muted); margin-top: 4px; line-height: 1.5; }
+    .serp__rank {
+      display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding: 4px 10px; border-radius: 999px;
+      background: rgba(163,230,53,0.12); border: 1px solid rgba(163,230,53,0.3);
+      font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--seo-lime);
+    }
+    .serp__rank::before { content: "▲"; }
+    .chart { margin-top: 14px; padding: 18px; border-radius: 14px; background: linear-gradient(180deg, rgba(163,230,53,0.05), transparent); border: 1px solid rgba(163,230,53,0.12); }
+    .chart__head { display: flex; justify-content: space-between; gap: 12px; font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--muted); margin-bottom: 8px; }
+    .chart__head strong { color: var(--seo-lime); font-weight: 500; }
+    .chart svg { width: 100%; height: 80px; display: block; }
+
+    /* Numbered lime cards */
+    .seo-caps__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 44px; }
+    .seo-cap {
+      position: relative; overflow: hidden; padding: 28px; border-radius: 18px;
+      border: 1px solid var(--line); background: var(--bg-soft);
+      transition: opacity .9s var(--easing-soft), filter .9s var(--easing-soft), transform .6s var(--easing-soft), border-color .3s var(--easing);
+    }
+    .seo-cap:hover { transform: translateY(-6px); border-color: rgba(163,230,53,0.3); }
+    .seo-cap::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(135deg, rgba(163,230,53,0.18), transparent 60%); opacity: 0; transition: opacity .4s var(--easing); }
+    .seo-cap:hover::before { opacity: 1; }
+    .seo-cap > * { position: relative; }
+    .seo-cap__top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .seo-cap .num { font-family: "JetBrains Mono", monospace; font-size: 12px; color: var(--seo-lime); }
+    .seo-cap .ic { color: rgba(163,230,53,0.6); }
+    .seo-cap .ic svg { width: 19px; height: 19px; }
+    .seo-cap h3 { margin-top: 12px; }
+    .seo-cap p { margin-top: 10px; font-size: 14.5px; line-height: 1.6; }
+
+    /* Prices */
+    .seo-pricing__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 44px; align-items: stretch; }
+    .seo-tier {
+      padding: 32px; border-radius: 22px; border: 1px solid var(--line); background: var(--bg-soft);
+      display: flex; flex-direction: column;
+      transition: opacity .9s var(--easing-soft), filter .9s var(--easing-soft), transform .5s var(--easing-soft), border-color .4s var(--easing-soft);
+    }
+    .seo-tier:hover { transform: translateY(-6px); border-color: rgba(163,230,53,0.3); }
+    .seo-tier.is-featured { border-color: rgba(163,230,53,0.45); background: linear-gradient(180deg, rgba(163,230,53,0.07), var(--bg-soft)); box-shadow: 0 30px 70px -36px rgba(163,230,53,0.45); }
+    .seo-tier .badge { align-self: flex-start; margin-bottom: 16px; padding: 4px 10px; border-radius: 999px; background: rgba(163,230,53,0.15); color: var(--seo-lime); font-family: "JetBrains Mono", monospace; font-size: 11px; letter-spacing: 0.06em; }
+    .seo-tier h3 { font-size: 22px; }
+    .seo-tier .price { font-family: "Space Grotesk", sans-serif; font-size: 38px; font-weight: 700; letter-spacing: -0.03em; margin-top: 10px; color: var(--text); }
+    .seo-tier .price small { font-size: 14px; color: var(--muted); font-weight: 400; letter-spacing: 0; }
+    .seo-tier .tier-text { font-size: 14px; margin-top: 10px; line-height: 1.6; }
+    .seo-tier ul { list-style: none; margin: 22px 0 26px; display: grid; gap: 10px; flex: 1; align-content: start; }
+    .seo-tier li { display: grid; grid-template-columns: auto 1fr; gap: 10px; font-size: 14px; color: var(--text); align-items: start; line-height: 1.5; }
+    .seo-tier li::before { content: "✓"; color: var(--seo-lime); font-weight: 700; width: 18px; height: 18px; margin-top: 1px; border-radius: 50%; background: rgba(163,230,53,0.1); display: grid; place-items: center; font-size: 11px; }
+    .seo-tier .btn { margin-top: auto; justify-content: center; }
+    .seo-tier .btn--primary { background: linear-gradient(135deg, var(--seo-lime), var(--seo-green)); color: #051008; }
+    .seo-tier .btn--primary:hover { box-shadow: 0 18px 60px -18px rgba(163,230,53,0.6); }
+
+    /* Steps */
+    .seo-process__grid { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-top: 44px; }
+    .seo-step { position: relative; padding: 24px; border-radius: 16px; border: 1px solid var(--line); background: rgba(255,255,255,0.02); }
+    .seo-step .num { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 14px; background: linear-gradient(135deg, var(--m-purple), var(--m-pink)); color: #fff; font-weight: 700; font-family: "JetBrains Mono", monospace; font-size: 13px; }
+    .seo-step h3 { font-size: 18px; }
+    .seo-step p { font-size: 14px; margin-top: 8px; line-height: 1.55; }
+
+    /* ----- Tablet ----- */
+    @media (max-width: 980px) {
+      .m-hero__inner { grid-template-columns: minmax(0, 1fr); }
+      .stage { max-width: 560px; width: 100%; margin-inline: auto; }
+      .seo-split { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+      .seo-caps__grid { grid-template-columns: repeat(2, 1fr); }
+      .seo-pricing__grid { grid-template-columns: minmax(0, 1fr); max-width: 560px; }
+      .seo-process__grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    /* ----- Phone ----- */
+    @media (max-width: 720px) {
+      .m-hero { padding: 110px 0 40px; min-height: auto; }
+      .m-hero__inner { gap: 28px; }
+      .m-hero h1 { font-size: clamp(34px, 9vw, 56px); line-height: 1.08; }
+      .m-hero .lede { font-size: 16px; margin-top: 18px; }
+      .m-hero .ctas { gap: 10px; margin-top: 24px; }
+      .stage { height: 480px; overflow: hidden; }
+      .phone--1 { left: 4%; top: 10px; width: 220px; height: 440px; transform: rotateY(-10deg) rotateZ(-3deg); animation: none; }
+      .phone--1::before { width: 88px; height: 22px; top: 11px; }
+      .phone--2 { right: -4%; top: 60px; width: 190px; height: 380px; transform: rotateY(12deg) rotateZ(4deg); animation: none; }
+      .phone--2::before { width: 76px; height: 20px; top: 11px; }
+      .phone__screen { zoom: 0.786; }
+      .bg-sec { padding-top: 70px; }
+      .caps__rail { grid-auto-columns: 78vw; gap: 12px; padding-top: 18px; }
+      .cap-card { padding: 22px; min-height: 250px; }
+      .serp { padding: 18px; }
+      .serp__title { font-size: 16px; }
+      .seo-caps__grid { grid-template-columns: 1fr; gap: 10px; margin-top: 28px; }
+      .seo-cap { padding: 22px; }
+      .seo-tier { padding: 24px; }
+      .seo-tier .price { font-size: 32px; }
+      .seo-process__grid { grid-template-columns: 1fr; gap: 10px; margin-top: 28px; }
+      .seo-step { padding: 20px; }
+    }
+    @media (max-width: 480px) {
+      .stage { height: 420px; }
+      .phone--1 { width: 190px; height: 380px; }
+      .phone--2 { width: 160px; height: 320px; top: 50px; }
+      .phone__screen { zoom: 0.68; }
+    }
   </style>
 </head>
 <body class="page-enter">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="nav">
-  <a href="/" class="nav__brand" aria-label="Cybespoke — home"><img src="/files/cybespoke-mark_256.png" alt="Cybespoke" class="logo" /></a>
-  <nav class="nav__links" aria-label="Primary">
-    <a href="/">Home</a>
-    <div class="nav__group is-active">
-      <button type="button" class="nav__trigger" aria-haspopup="true" aria-expanded="false">Services <span class="nav__caret" aria-hidden="true"></span></button>
-      <div class="nav__mega" role="menu">
-        <a href="/services/custom-ai" class="m--ai" role="menuitem">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 4.2L18 8.8l-3.4 2.7L15.4 16 12 13.7 8.6 16l.8-4.5L6 8.8l4.4-1.6L12 3z"/></svg></span>
-          <span><strong>AI made for you</strong><span class="desc">AI in your tools, or a new app</span></span>
-        </a>
-        <a href="/services/security" class="m--mob" role="menuitem">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <span><strong>Security</strong><span class="desc">Find weak spots before hackers do</span></span>
-        </a>
-        <a href="/services/build-grow" class="m--seo active" role="menuitem">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13.5" rx="2"/><path d="M2.5 8h19"/><path d="M9 21h6"/><path d="M12 17.5V21"/></svg></span>
-          <span><strong>Websites, apps &amp; Google SEO</strong><span class="desc">Build it, then get found</span></span>
-        </a>
-      </div>
-    </div>
-    <a href="/about">About</a>
-    <a href="/#contact">Contact</a>
-  </nav>
-  <a href="/start" class="nav__cta">Start a project</a>
-</header>
+    <a href="/" class="nav__brand" aria-label="Cybespoke — home"><span class="logo" aria-hidden="true"></span> Cybespoke</a>
+    <nav class="nav__links" id="site-menu" aria-label="Main">
+      <a href="/services/custom-ai">AI</a>
+      <a href="/services/security">Security</a>
+      <a href="/services/build-grow" class="active" aria-current="page">Websites &amp; SEO</a>
+      <a href="/about">About</a>
+      <a href="/start" class="nav__menu-cta">Start a project</a>
+    </nav>
+    <a href="/start" class="nav__cta">Start a project</a>
+    <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span><span></span></button>
+  </header>
 
-  <main>
-    <section class="svc-hero">
-      <div class="container svc-hero__inner">
-        <div class="reveal">
-          <div class="svc-eyebrow"><span class="dot"></span> Service 03 · Websites, apps &amp; Google</div>
-          <h1>Websites and apps that <span class="grad">get found</span>.</h1>
+  <main id="main">
+    <section class="m-hero">
+      <div class="container m-hero__inner">
+        <div>
+          <div class="section-eyebrow"><span class="dot"></span> Service 03 · Websites, apps &amp; Google</div>
+          <h1>Websites and apps that <span class="found">get found</span>.</h1>
           <p class="lede">We still build websites, phone apps and office tools, safe by default. And we help more people find you on Google.</p>
           <div class="ctas">
-            <a href="/start" class="btn btn--primary"><span>Start a project →</span></a>
-            <a href="#build" class="btn btn--ghost"><span>What you get</span></a>
+            <a href="/start" class="btn btn--primary">Start a project →</a>
+            <a href="#build" class="btn btn--ghost">What you get</a>
           </div>
-          <nav class="svc-jump" aria-label="On this page">
+          <nav class="jump" aria-label="On this page">
             <a href="#build">Websites &amp; apps</a>
             <a href="#seo">Google search (SEO)</a>
             <a href="#pricing">SEO prices</a>
           </nav>
         </div>
-        <div class="svc-visual reveal">
-          <div class="svc-visual__bg"></div>
-          <div class="svc-icon-large"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13.5" rx="2"/><path d="M2.5 8h19"/><path d="M9 21h6"/><path d="M12 17.5V21"/></svg></div>
+
+        <div class="stage reveal" aria-hidden="true">
+          <div class="phone phone--1">
+            <div class="phone__screen">
+              <div class="status"><span>9:41</span><div class="icons"><i></i><i></i><i></i></div></div>
+              <div class="app__head">
+                <div class="app__greeting">Good morning,</div>
+                <div class="app__title">Alex 👋</div>
+              </div>
+              <div class="balance">
+                <div class="label">Orders this week</div>
+                <div class="amount">128</div>
+              </div>
+              <div class="feed">
+                <div class="feed__title">Activity</div>
+                <div class="notif"><div class="av"></div><div class="body"><div class="name">New order</div><div class="msg">#1042 · £84.00 · paid online</div></div><div class="time">2m</div></div>
+                <div class="notif"><div class="av av--b"></div><div class="body"><div class="name">Invoice paid</div><div class="msg">£1,200 · thank you!</div></div><div class="time">1h</div></div>
+                <div class="notif"><div class="av av--c"></div><div class="body"><div class="name">New review</div><div class="msg">★★★★★ Fast and friendly</div></div><div class="time">3h</div></div>
+              </div>
+              <div class="tabs"><i class="active"></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="phone phone--2">
+            <div class="phone__screen">
+              <div class="status"><span>9:41</span><div class="icons"><i></i><i></i><i></i></div></div>
+              <div class="onb">
+                <div class="onb__hero"></div>
+                <div class="onb__title">Welcome aboard.</div>
+                <div class="onb__sub">Book, pay and track your orders in one place.</div>
+                <div class="onb__btn">Get started</div>
+                <div class="onb__dots"><i></i><i class="active"></i><i></i></div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="features container" id="build">
+    <section class="bg-sec container" id="build">
       <div class="reveal">
-        <div class="svc-eyebrow"><span class="dot"></span> Websites &amp; apps</div>
-        <h2 style="margin-top: 14px;">We build it.</h2>
-        <p class="features__intro">Websites, apps and tools, built by our own team in Belfast. Fixed price, weekly demos, and you own every line of code.</p>
-      </div>
-      <div class="features__grid">
-        <div class="feature reveal" data-spotlight><div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13.5" rx="2"/><path d="M2.5 8h19"/><path d="M9 21h6"/><path d="M12 17.5V21"/></svg></div><h3>Websites &amp; online shops</h3><p>Fast websites and online shops that win you customers.</p></div>
-        <div class="feature reveal" data-spotlight><div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="6.5" r="2.5"/><path d="M21 14c0-2.2-1.8-4-4-4"/></svg></div><h3>Customer portals &amp; dashboards</h3><p>Places where customers log in, pay bills and see reports.</p></div>
-        <div class="feature reveal" data-spotlight><div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 5.5h3"/><circle cx="12" cy="18.5" r="0.7" fill="currentColor"/></svg></div><h3>Phone apps</h3><p>iPhone and Android apps people keep on their home screen.</p></div>
-        <div class="feature reveal" data-spotlight><div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5a4 4 0 0 0-5.4 5.2L4 14.9a1.7 1.7 0 1 0 2.4 2.4l5.3-5.2a4 4 0 0 0 5.2-5.4l-2.6 2.6-2-2 2.2-2.8z"/></svg></div><h3>Office tools</h3><p>Back‑office software, like a customer list (CRM), built around how your team works.</p></div>
-        <div class="feature reveal" data-spotlight><div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h10M5 8v8M19 8v8M7 18h10"/></svg></div><h3>Joining systems</h3><p>Getting systems that were never meant to talk to each other to share information.</p></div>
-        <div class="feature reveal" data-spotlight><div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Safe hosting</h3><p>Every build is kept online, updated and watched. See <a href="/services/security">Security</a>.</p></div>
+          <div class="section-eyebrow"><span class="dot"></span> Websites &amp; apps</div>
+          <h2 class="section-title">We build it.</h2>
+          <p class="section-intro">Websites, apps and tools, built by our own team in Belfast. Fixed price, weekly demos, and you own every line of code.</p>
+          <p class="caps__hint">Swipe or drag the cards →</p>
+        </div>
+      <div class="caps__rail reveal" tabindex="0" role="region" aria-label="Websites &amp; apps">
+        <div class="cap-card"><div><div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13.5" rx="2"/><path d="M2.5 8h19"/><path d="M9 21h6"/><path d="M12 17.5V21"/></svg></div><h3>Websites &amp; online shops</h3><p>Fast websites and online shops that win you customers.</p></div><span class="cap-card__num">01 / 06</span></div>
+        <div class="cap-card"><div><div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="6.5" r="2.5"/><path d="M21 14c0-2.2-1.8-4-4-4"/></svg></div><h3>Customer portals &amp; dashboards</h3><p>Places where customers log in, pay bills and see reports.</p></div><span class="cap-card__num">02 / 06</span></div>
+        <div class="cap-card"><div><div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 5.5h3"/><circle cx="12" cy="18.5" r="0.7" fill="currentColor"/></svg></div><h3>Phone apps</h3><p>iPhone and Android apps people keep on their home screen.</p></div><span class="cap-card__num">03 / 06</span></div>
+        <div class="cap-card"><div><div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5a4 4 0 0 0-5.4 5.2L4 14.9a1.7 1.7 0 1 0 2.4 2.4l5.3-5.2a4 4 0 0 0 5.2-5.4l-2.6 2.6-2-2 2.2-2.8z"/></svg></div><h3>Office tools</h3><p>Back‑office software, like a customer list (CRM), built around how your team works.</p></div><span class="cap-card__num">04 / 06</span></div>
+        <div class="cap-card"><div><div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h10M5 8v8M19 8v8M7 18h10"/></svg></div><h3>Joining systems</h3><p>Getting systems that were never meant to talk to each other to share information.</p></div><span class="cap-card__num">05 / 06</span></div>
+        <div class="cap-card"><div><div class="glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Safe hosting</h3><p>Every build is kept online, updated and watched. See <a href="/services/security">Security</a>.</p></div><span class="cap-card__num">06 / 06</span></div>
       </div>
     </section>
-    <section class="features container" id="seo">
-      <div class="reveal">
-        <div class="svc-eyebrow"><span class="dot"></span> Google search (SEO)</div>
-        <h2 style="margin-top: 14px;">We help people find you.</h2>
-        <p class="features__intro">A good website is only half the job. We help you show up higher on Google (this is called <em>SEO</em>) and turn visitors into enquiries, with reports you'll actually read.</p>
+
+    <div class="seo-zone">
+    <section class="bg-sec container" id="seo">
+      <div class="seo-split">
+        <div class="reveal">
+          <div class="section-eyebrow"><span class="dot"></span> Google search (SEO)</div>
+          <h2 class="section-title">We help people find you.</h2>
+          <p class="section-intro">A good website is only half the job. We help you show up higher on Google (this is called <em>SEO</em>) and turn visitors into enquiries, with reports you'll actually read.</p>
+        </div>
+        <div class="serp reveal" role="img" aria-label="Example: Google results with your business at the top.">
+          <div class="serp__bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>your business in Belfast</div>
+          <div class="serp__results">
+            <div class="serp__result">
+              <div class="serp__url">your-business.co.uk</div>
+              <div class="serp__title is-yours">Your business, at the top of Google</div>
+              <div class="serp__snippet">Fast pages, clear words and good reviews, so people nearby pick you first.</div>
+              <span class="serp__rank">moving up</span>
+            </div>
+            <div class="serp__result">
+              <div class="serp__url">competitor-a.co.uk</div>
+              <div class="serp__title">Competitor A</div>
+              <div class="serp__snippet">A slow website that nobody has looked after in years.</div>
+            </div>
+            <div class="serp__result">
+              <div class="serp__url">competitor-b.co.uk</div>
+              <div class="serp__title">Competitor B</div>
+              <div class="serp__snippet">Stuck on page two, missing the basics Google looks for.</div>
+            </div>
+          </div>
+          <div class="chart">
+            <div class="chart__head"><span>Visits from Google · example</span><strong>▲ going up</strong></div>
+            <svg viewBox="0 0 400 80" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#a3e635" stop-opacity="0.4"/>
+                  <stop offset="1" stop-color="#a3e635" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M 0 70 Q 50 65, 80 60 T 160 50 T 240 38 T 320 22 T 400 8 L 400 80 L 0 80 Z" fill="url(#chartFill)"/>
+              <path d="M 0 70 Q 50 65, 80 60 T 160 50 T 240 38 T 320 22 T 400 8" fill="none" stroke="#a3e635" stroke-width="2" vector-effect="non-scaling-stroke"/>
+            </svg>
+          </div>
+        </div>
       </div>
-      <div class="features__grid">
-        <div class="feature reveal" data-spotlight><div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3>Website check‑up</h3><p>A plain‑English report on what is holding your site back, and what we would do.</p></div>
-        <div class="feature reveal" data-spotlight><div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg></div><h3>Page &amp; behind‑the‑scenes fixes</h3><p>Page titles, headings, speed and the hidden details Google reads, done properly.</p></div>
-        <div class="feature reveal" data-spotlight><div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><h3>Local search</h3><p>Your Google Business Profile, local listings and reviews, so people nearby find you first.</p></div>
-        <div class="feature reveal" data-spotlight><div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V21h16"/></svg></div><h3>Words &amp; content</h3><p>The words your customers really type into Google, turned into pages that show up.</p></div>
-        <div class="feature reveal" data-spotlight><div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 17 9.5 10.5 13.5 14.5 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div><h3>Google &amp; Facebook ads</h3><p>Paid ads on Google, and ads that remind past visitors about you. No agency markup.</p></div>
-        <div class="feature reveal" data-spotlight><div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>More enquiries</h3><p>We fix the parts of your site where visitors give up and leave.</p></div>
+      <div class="seo-caps__grid">
+        <div class="seo-cap reveal"><div class="seo-cap__top"><span class="num">// 01</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span></div><h3>Website check‑up</h3><p>A plain‑English report on what is holding your site back, and what we would do.</p></div>
+        <div class="seo-cap reveal"><div class="seo-cap__top"><span class="num">// 02</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg></span></div><h3>Page &amp; behind‑the‑scenes fixes</h3><p>Page titles, headings, speed and the hidden details Google reads, done properly.</p></div>
+        <div class="seo-cap reveal"><div class="seo-cap__top"><span class="num">// 03</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span></div><h3>Local search</h3><p>Your Google Business Profile, local listings and reviews, so people nearby find you first.</p></div>
+        <div class="seo-cap reveal"><div class="seo-cap__top"><span class="num">// 04</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V21h16"/></svg></span></div><h3>Words &amp; content</h3><p>The words your customers really type into Google, turned into pages that show up.</p></div>
+        <div class="seo-cap reveal"><div class="seo-cap__top"><span class="num">// 05</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 17 9.5 10.5 13.5 14.5 21 7"/><polyline points="15 7 21 7 21 13"/></svg></span></div><h3>Google &amp; Facebook ads</h3><p>Paid ads on Google, and ads that remind past visitors about you. No agency markup.</p></div>
+        <div class="seo-cap reveal"><div class="seo-cap__top"><span class="num">// 06</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span></div><h3>More enquiries</h3><p>We fix the parts of your site where visitors give up and leave.</p></div>
       </div>
     </section>
-    <section class="features container" id="pricing">
+    <section class="bg-sec container" id="pricing">
       <div class="reveal">
-        <div class="svc-eyebrow"><span class="dot"></span> SEO prices</div>
-        <h2 style="margin-top: 14px;">Honest monthly prices.</h2>
-        <p class="features__intro">Stop any time. These are starting points. We will build a plan that fits your business.</p>
-      </div>
-      <div class="plans">
-        <div class="plan reveal" data-spotlight>
-          <span class="plan__tag">Starter</span>
+          <div class="section-eyebrow"><span class="dot"></span> SEO prices</div>
+          <h2 class="section-title">Honest monthly prices.</h2>
+          <p class="section-intro">Stop any time. These are starting points. We will build a plan that fits your business.</p>
+        </div>
+      <div class="seo-pricing__grid">
+        <div class="seo-tier reveal">
+          <span class="badge">Starter</span>
           <h3>Local</h3>
-          <div class="plan__price">£450 <small>/ month</small></div>
-          <p>For small businesses in Belfast and Northern Ireland who want to be found nearby.</p>
+          <div class="price">£450 <small>/ month</small></div>
+          <p class="tier-text">For small businesses in Belfast and Northern Ireland who want to be found nearby.</p>
           <ul><li>Website check‑up &amp; quick fixes</li><li>Google Business Profile set up</li><li>Improve 5 key pages</li><li>Local listings &amp; asking for reviews</li><li>Monthly report</li></ul>
-          <a href="/start" class="btn btn--ghost"><span>Start with Local →</span></a>
+          <a href="/start" class="btn btn--ghost">Start with Local →</a>
         </div>
-        <div class="plan reveal plan--pop" data-spotlight>
-          <span class="plan__tag">Most popular</span>
+        <div class="seo-tier reveal is-featured">
+          <span class="badge">Most popular</span>
           <h3>Growth</h3>
-          <div class="plan__price">£950 <small>/ month</small></div>
-          <p>For businesses ready to show up across the UK, publish articles and run ads.</p>
+          <div class="price">£950 <small>/ month</small></div>
+          <p class="tier-text">For businesses ready to show up across the UK, publish articles and run ads.</p>
           <ul><li>Everything in Local</li><li>Find the words customers search for</li><li>2 articles a month</li><li>Google Ads run for you (£500 ad spend included)</li><li>See which visits become enquiries, weekly reports</li></ul>
-          <a href="/start" class="btn btn--primary"><span>Choose Growth →</span></a>
+          <a href="/start" class="btn btn--primary">Choose Growth →</a>
         </div>
-        <div class="plan reveal" data-spotlight>
-          <span class="plan__tag">Made for you</span>
+        <div class="seo-tier reveal">
+          <span class="badge">Made for you</span>
           <h3>Scale</h3>
-          <div class="plan__price">From £2k</div>
-          <p>For bigger teams who want search, articles, ads and website improvements all handled.</p>
+          <div class="price">From £2k</div>
+          <p class="tier-text">For bigger teams who want search, articles, ads and website improvements all handled.</p>
           <ul><li>Everything in Growth</li><li>4+ articles a month</li><li>Google &amp; Facebook ads run for you</li><li>Ongoing changes to get more enquiries</li><li>Direct line to your expert</li></ul>
-          <a href="/start" class="btn btn--ghost"><span>Talk to us →</span></a>
+          <a href="/start" class="btn btn--ghost">Talk to us →</a>
         </div>
       </div>
     </section>
+    </div>
 
-    <section class="features container" id="steps">
+    <section class="bg-sec container" id="steps">
       <div class="reveal">
-        <div class="svc-eyebrow"><span class="dot"></span> How we work</div>
-        <h2 style="margin-top: 14px;">From first call to live.</h2>
-      </div>
-      <ol class="steps" style="list-style:none;padding:0;">
-        <li class="step reveal" data-spotlight><span class="step__num">01</span><h3>Talk</h3><p>We learn what you need and who it is for.</p></li>
-        <li class="step reveal" data-spotlight><span class="step__num">02</span><h3>Plan</h3><p>You get a written plan and a fixed price.</p></li>
-        <li class="step reveal" data-spotlight><span class="step__num">03</span><h3>Design</h3><p>See how it will look and work before we build it.</p></li>
-        <li class="step reveal" data-spotlight><span class="step__num">04</span><h3>Build</h3><p>Weekly demos, so you can steer as we go.</p></li>
-        <li class="step reveal" data-spotlight><span class="step__num">05</span><h3>Launch &amp; grow</h3><p>We put it live, keep it safe, and help people find it.</p></li>
+          <div class="section-eyebrow"><span class="dot"></span> How we work</div>
+          <h2 class="section-title">From first call to live.</h2>
+        </div>
+      <ol class="seo-process__grid">
+        <li class="seo-step reveal"><span class="num">01</span><h3>Talk</h3><p>We learn what you need and who it is for.</p></li>
+        <li class="seo-step reveal"><span class="num">02</span><h3>Plan</h3><p>You get a written plan and a fixed price.</p></li>
+        <li class="seo-step reveal"><span class="num">03</span><h3>Design</h3><p>See how it will look and work before we build it.</p></li>
+        <li class="seo-step reveal"><span class="num">04</span><h3>Build</h3><p>Weekly demos, so you can steer as we go.</p></li>
+        <li class="seo-step reveal"><span class="num">05</span><h3>Launch &amp; grow</h3><p>We put it live, keep it safe, and help people find it.</p></li>
       </ol>
     </section>
-
-    <section class="features container" id="faq">
+    <section class="bg-sec container" id="faq">
       <div class="reveal">
-        <div class="svc-eyebrow"><span class="dot"></span> Common questions</div>
-        <h2 style="margin-top: 14px;">Straight answers.</h2>
-      </div>
+          <div class="section-eyebrow"><span class="dot"></span> Common questions</div>
+          <h2 class="section-title">Straight answers.</h2>
+        </div>
       <div class="faq reveal">
         <details><summary>How long until we show up higher on Google?</summary><p>Small wins in the first month, like speed, page titles and your Google Business Profile. Bigger jumps usually take three to six months.</p></details>
         <details><summary>Do you tie us into long contracts?</summary><p>No. SEO is month by month. Builds have a fixed price.</p></details>
@@ -235,65 +493,87 @@
         <details><summary>Will we own everything?</summary><p>Yes. Code, words, accounts and tracking all belong to you.</p></details>
       </div>
 
-      <div class="svc-cta reveal">
-        <div class="svc-eyebrow"><span class="dot"></span> Get started</div>
-        <h2 style="margin-top: 18px;">Got a website or app in mind?</h2>
+      <div class="page-cta reveal">
+        <div class="section-eyebrow"><span class="dot"></span> Get started</div>
+        <h2>Got a website or app in mind?</h2>
         <p>Tell us about it, even if it is a rough idea. We will reply within one working day with a fixed price.</p>
-        <div style="display:flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
-          <a href="/start" class="btn btn--primary"><span>Start a project →</span></a>
-          <a href="mailto:hello@cybespoke.co.uk" class="btn btn--ghost"><span>hello@cybespoke.co.uk</span></a>
+        <div class="page-cta__actions">
+          <a href="/start" class="btn btn--primary">Start a project →</a>
+          <a href="mailto:hello@cybespoke.co.uk" class="btn btn--ghost">hello@cybespoke.co.uk</a>
         </div>
       </div>
 
-      <div class="pager reveal">
+      <nav class="pager reveal" aria-label="Other services">
         <a href="/services/security">← Security</a>
         <a href="/services/custom-ai">AI made for you →</a>
-      </div>
+      </nav>
     </section>
   </main>
 
   <footer class="footer">
-  <div class="container footer__grid">
-    <div>
-      <div class="footer__brand" aria-label="Cybespoke">
-        <img src="/files/cybespoke-full-fordark_1000.png" alt="Cybespoke" class="footer__logo footer__logo--dark" width="120" />
-        <img src="/files/cybespoke-full-forlight_1000.png" alt="Cybespoke" class="footer__logo footer__logo--light" width="120" />
+    <div class="container footer__grid">
+      <div>
+        <a href="/" class="nav__brand" aria-label="Cybespoke — home"><span class="logo" aria-hidden="true"></span> Cybespoke</a>
+        <p class="footer__lede">We build AI and custom software for your business, and keep it safe from hackers.</p>
+        <p class="footer__meta">Hours: 09:00 – 17:00, Mon – Fri (UK time)</p>
       </div>
-      <p class="footer__lede">We build AI and custom software for your business, and keep it safe from hackers.</p>
-      <p class="footer__meta">Hours: 09:00 – 17:00, Mon – Fri (UK time)</p>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/services/custom-ai">AI made for you</a></li>
+          <li><a href="/services/security">Security</a></li>
+          <li><a href="/services/build-grow">Websites, apps &amp; Google</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a href="/start">Start a project</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="/privacy">Privacy notice</a></li>
+          <li><a href="/cookies">Cookie policy</a></li>
+          <li><a href="/terms">Terms of use</a></li>
+          <li><a href="/accessibility">Accessibility</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h4>Services</h4>
-      <ul>
-        <li><a href="/services/custom-ai">AI made for you</a></li>
-        <li><a href="/services/security">Security</a></li>
-        <li><a href="/services/build-grow">Websites, apps &amp; Google</a></li>
-      </ul>
+    <div class="container footer__bottom">
+      <span>© <span data-year>2026</span> Cybespoke. All rights reserved.</span>
+      <span>Made in Belfast.</span>
     </div>
-    <div>
-      <h4>Studio</h4>
-      <ul>
-        <li><a href="/about">About</a></li>
-        <li><a href="/#contact">Contact</a></li>
-        <li><a href="/start">Start a project</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Legal</h4>
-      <ul>
-        <li><a href="/privacy">Privacy notice</a></li>
-        <li><a href="/cookies">Cookie policy</a></li>
-        <li><a href="/terms">Terms of use</a></li>
-        <li><a href="/accessibility">Accessibility</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="container footer__bottom">
-    <span>© <span data-year>2026</span> Cybespoke. All rights reserved.</span>
-    <span>Made in Belfast.</span>
-  </div>
-</footer>
+  </footer>
 
   <script src="/assets/js/global.js"></script>
+  <script>
+    /* Drag the cards sideways with a mouse (touch screens can already swipe) */
+    (() => {
+      const rail = document.querySelector(".caps__rail");
+      if (!rail || !window.matchMedia("(pointer: fine)").matches) return;
+      let down = false, moved = false, startX = 0, startLeft = 0;
+      rail.addEventListener("pointerdown", e => {
+        if (e.pointerType !== "mouse" || e.button !== 0) return;
+        down = true; moved = false; startX = e.clientX; startLeft = rail.scrollLeft;
+      });
+      window.addEventListener("pointermove", e => {
+        if (!down) return;
+        const dx = e.clientX - startX;
+        if (!moved && Math.abs(dx) > 4) { moved = true; rail.classList.add("is-dragging"); }
+        if (moved) rail.scrollLeft = startLeft - dx;
+      });
+      window.addEventListener("pointerup", () => {
+        if (!down) return;
+        down = false;
+        rail.classList.remove("is-dragging");
+      });
+      rail.addEventListener("click", e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+      rail.addEventListener("dragstart", e => e.preventDefault());
+    })();
+  </script>
 </body>
 </html>

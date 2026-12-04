@@ -20,12 +20,17 @@ Cloudflare Pages serves `about.html` at `/about` (clean URLs) automatically.
 
 ## Design
 
-- The original (PHP-era) look, now plain static HTML: `assets/css/global.css` on every page, plus
-  `assets/css/style.css` for the home and about pages. Fraunces for headlines, Inter Tight for text,
-  JetBrains Mono for labels. Light/dark toggle in the header.
-- Scripts: `assets/js/global.js` on every page (theme toggle, fade-in on scroll, WhatsApp button, footer year),
-  plus `assets/js/script.js` on home and about (step timeline).
-- Service pages keep their own colours and styles in a `<style>` block at the top of each file.
+- The first static design (May 2026, "magpie" teal → blue → violet), dark only, with the ring logo
+  (drawn in CSS; icons in `assets/favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`).
+- `assets/css/global.css` on every page, plus `assets/css/style.css` for the home and about pages.
+  Space Grotesk for headings, Inter for text, JetBrains Mono for labels.
+- Scripts: `assets/js/global.js` on every page (fade-in on scroll, cursor glow, nav on scroll, phone menu,
+  card tilt, footer year, WhatsApp button).
+- Each service page has its own look in a `<style>` block at the top of the file:
+  - `custom-ai.html` — pink/violet, moving "neural" dots and a typing answer card.
+  - `security.html` — cyan code look with a terminal window.
+  - `build-grow.html` — purple app phones, then a lime Google section with an example search result.
+- The terminal, phones and search result are example pictures, not real data.
 - The contact form on `/start` sends email with EmailJS straight from the browser.
 
 ## Editing

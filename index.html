@@ -2,8 +2,8 @@
 <html lang="en-GB">
 <head>
   <meta charset="utf-8" />
-  <script>(function(){try{var t=localStorage.getItem("cybespoke-theme");document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
   <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#050508" />
   <title>Cybespoke — Custom software development | Belfast</title>
   <meta name="description" content="We build custom software for your business: web apps, phone apps and office tools. Fixed prices, kept safe from hackers. Belfast, UK &amp; Ireland." />
   <link rel="canonical" href="https://cybespoke.co.uk/" />
@@ -18,13 +18,13 @@
   <meta name="twitter:title" content="Cybespoke — Custom software development | Belfast" />
   <meta name="twitter:description" content="We build custom software for your business: web apps, phone apps and office tools. Fixed prices, kept safe from hackers. Belfast, UK &amp; Ireland." />
   <meta name="twitter:image" content="https://cybespoke.co.uk/assets/og-banner.svg" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/files/cybespoke-mark_square_32.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/files/cybespoke-mark_square_180.png" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/css/global.css" />
-  <link rel="stylesheet" href="/assets/css/style.css" />
   <script type="application/ld+json">
 {
     "@context": "https://schema.org",
@@ -101,351 +101,286 @@
     ]
 }
   </script>
+  <link rel="stylesheet" href="/assets/css/style.css" />
 </head>
 <body class="page-enter">
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="nav">
-  <a href="/" class="nav__brand" aria-label="Cybespoke — home"><img src="/files/cybespoke-mark_256.png" alt="Cybespoke" class="logo" /></a>
-  <nav class="nav__links" aria-label="Primary">
-    <a href="/" class="active">Home</a>
-    <div class="nav__group">
-      <button type="button" class="nav__trigger" aria-haspopup="true" aria-expanded="false">Services <span class="nav__caret" aria-hidden="true"></span></button>
-      <div class="nav__mega" role="menu">
-        <a href="/services/custom-ai" class="m--ai" role="menuitem">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.6 4.2L18 8.8l-3.4 2.7L15.4 16 12 13.7 8.6 16l.8-4.5L6 8.8l4.4-1.6L12 3z"/></svg></span>
-          <span><strong>AI made for you</strong><span class="desc">AI in your tools, or a new app</span></span>
-        </a>
-        <a href="/services/security" class="m--mob" role="menuitem">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <span><strong>Security</strong><span class="desc">Find weak spots before hackers do</span></span>
-        </a>
-        <a href="/services/build-grow" class="m--seo" role="menuitem">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13.5" rx="2"/><path d="M2.5 8h19"/><path d="M9 21h6"/><path d="M12 17.5V21"/></svg></span>
-          <span><strong>Websites, apps &amp; Google SEO</strong><span class="desc">Build it, then get found</span></span>
-        </a>
-      </div>
-    </div>
-    <a href="/about">About</a>
-    <a href="/#contact">Contact</a>
-  </nav>
-  <a href="/start" class="nav__cta">Start a project</a>
-</header>
+    <a href="/" class="nav__brand" aria-label="Cybespoke — home"><span class="logo" aria-hidden="true"></span> Cybespoke</a>
+    <nav class="nav__links" id="site-menu" aria-label="Main">
+      <a href="/services/custom-ai">AI</a>
+      <a href="/services/security">Security</a>
+      <a href="/services/build-grow">Websites &amp; SEO</a>
+      <a href="/about">About</a>
+      <a href="/start" class="nav__menu-cta">Start a project</a>
+    </nav>
+    <a href="/start" class="nav__cta">Start a project</a>
+    <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu"><span></span><span></span></button>
+  </header>
+
+  <main id="main">
     <!-- HERO -->
-  <section class="hero">
-    <div class="hero__glow" aria-hidden="true"></div>
-    <div class="container hero__inner">
-      <div>
-        <h1>
-          <span class="word">Custom&nbsp;software,</span>
-          <span class="word grad" data-text="made">made</span>
-          <span class="word">for&nbsp;you.</span>
-        </h1>
-        <p class="hero__lede">We build custom software for your business: web apps, phone apps and office tools. Fixed prices, and kept safe from hackers.</p>
-        <div class="hero__cta">
-          <a href="/start" class="btn btn--primary"><span>Contact us →</span></a>
-          <a href="#services" class="btn btn--ghost"><span>See our services</span></a>
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div>
+          <h1>
+            <span class="word">Custom</span>
+            <span class="word">software,</span>
+            <span class="word grad">made</span>
+            <span class="word">for&nbsp;you.</span>
+          </h1>
+          <p class="hero__lede">We build custom software for your business: web apps, phone apps and office tools. Fixed prices, and kept safe from hackers.</p>
+          <div class="hero__cta">
+            <a href="/start" class="btn btn--primary">Contact us →</a>
+            <a href="#services" class="btn btn--ghost">See our services</a>
+          </div>
+        </div>
+
+        <div class="float-stack reveal">
+          <a href="/services/custom-ai" class="tile tile--ai">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.6 4.2L18 8.8l-3.4 2.7L15.4 16 12 13.7 8.6 16l.8-4.5L6 8.8l4.4-1.6L12 3z"/></svg></div>
+            <h3>AI made for you</h3>
+            <p>AI in the tools you already use, or a new web or phone app. Set up to keep your AI bill low.</p>
+          </a>
+          <a href="/services/security" class="tile tile--sec">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Security</h3>
+            <p>We find the weak spots before hackers do, then fix them and keep watch.</p>
+          </a>
+          <a href="/services/build-grow" class="tile tile--web">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13.5" rx="2"/><path d="M2.5 8h19"/><path d="M9 21h6"/><path d="M12 17.5V21"/></svg></div>
+            <h3>Websites &amp; apps</h3>
+            <p>Websites, online shops, phone apps and office tools, built by our own team.</p>
+          </a>
+          <a href="/services/build-grow#seo" class="tile tile--seo">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+            <h3>Google SEO</h3>
+            <p>We help more people find you on Google, with reports you'll actually read.</p>
+          </a>
         </div>
       </div>
+    </section>
 
-      <ol class="hero-steps">
-        <li class="hero-step hero-step--a" data-spotlight>
-          <span class="hero-step__num">01</span>
-          <div class="hero-step__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22 2L11 13" />
-              <path d="M22 2L15 22 11 13 2 9 22 2Z" />
-            </svg>
+    <!-- THREE EASY STEPS -->
+    <section class="start-steps container" aria-labelledby="start-steps-title">
+      <h2 class="section-eyebrow reveal" id="start-steps-title"><span class="dot"></span> How to start</h2>
+      <ol class="start-steps__list">
+        <li class="start-step start-step--a reveal">
+          <div class="start-step__top">
+            <div class="start-step__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2L15 22 11 13 2 9 22 2Z"/></svg></div>
+            <span class="start-step__num">01</span>
           </div>
-          <div class="hero-step__body">
-            <h3>Send us your requirement</h3>
-            <p>A few lines about what you need. No long forms.</p>
-          </div>
+          <h3>Send us your requirement</h3>
+          <p>A few lines about what you need. No long forms.</p>
         </li>
-        <li class="hero-step hero-step--b" data-spotlight>
-          <span class="hero-step__num">02</span>
-          <div class="hero-step__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M17 11a4 4 0 1 0-4-4" />
-              <path d="M7 13a4 4 0 1 0 4 4" />
-              <path d="M17 21a4 4 0 0 0-4-4" />
-              <path d="M7 3a4 4 0 0 1 4 4" />
-            </svg>
+        <li class="start-step start-step--b reveal">
+          <div class="start-step__top">
+            <div class="start-step__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
+            <span class="start-step__num">02</span>
           </div>
-          <div class="hero-step__body">
-            <h3>One‑to‑one session</h3>
-            <p>A 30‑minute call to understand your problem and plan the fix.</p>
-          </div>
+          <h3>One‑to‑one session</h3>
+          <p>A 30‑minute call to understand your problem and plan the fix.</p>
         </li>
-        <li class="hero-step hero-step--c" data-spotlight>
-          <span class="hero-step__num">03</span>
-          <div class="hero-step__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-              <path d="M14 2v6h6" />
-              <path d="m9 15 2 2 4-4" />
-            </svg>
+        <li class="start-step start-step--c reveal">
+          <div class="start-step__top">
+            <div class="start-step__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></div>
+            <span class="start-step__num">03</span>
           </div>
-          <div class="hero-step__body">
-            <h3>Get a free quote</h3>
-            <p>Within one working day. A clear price, and no pressure to say yes.</p>
-          </div>
+          <h3>Get a free quote</h3>
+          <p>Within one working day. A clear price, and no pressure to say yes.</p>
         </li>
       </ol>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Custom software</span><span>AI made for you</span><span>Security</span><span>Websites</span><span>Phone apps</span><span>Google SEO</span><span>Office tools</span>
+        <span>Custom software</span><span>AI made for you</span><span>Security</span><span>Websites</span><span>Phone apps</span><span>Google SEO</span><span>Office tools</span>
+      </div>
     </div>
-  </section>
+
     <!-- WHAT WE DO -->
-  <section class="capabilities container" id="services">
-    <div class="capabilities__head reveal">
-      <div>
-        <div class="section-eyebrow"><span class="dot"></span> What we do</div>
-        <h2>Three ways we help, plus one.<br /><span class="soft">AI, security, and people who do the work.</span></h2>
+    <section class="services container" id="services">
+      <div class="services__head reveal">
+        <div>
+          <div class="section-eyebrow"><span class="dot"></span> What we do</div>
+          <h2 class="section-title">Three ways we help.<br /><span class="soft">AI, security, and websites that get found.</span></h2>
+        </div>
+        <p>Pick one to see what you get, how it works and what it costs.</p>
       </div>
-      <p>Pick one to see what you get, how it works and what it costs.</p>
-    </div>
 
-    <div class="capabilities__grid">
-      <a href="/services/custom-ai" class="cap reveal" data-spotlight>
-        <span class="cap__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 3l1.6 4.2L18 8.8l-3.4 2.7L15.4 16 12 13.7 8.6 16l.8-4.5L6 8.8l4.4-1.6L12 3z" />
-            <path d="M19 14.5l.6 1.7 1.7.6-1.7.6L19 19l-.6-1.6-1.7-.6 1.7-.6.6-1.7z" />
-            <path d="M5 16l.4 1.2 1.2.4-1.2.4L5 19.2l-.4-1.2-1.2-.4 1.2-.4.4-1.2z" />
-          </svg>
-        </span>
-        <h3>AI made for you</h3>
-        <p>We add AI to the software you already use, or build a new web or phone app. It can run on your own computers or online, and we set it up to keep your AI bill low.</p>
-        <span class="cap__arrow" aria-hidden="true">→</span>
-      </a>
-
-      <a href="/services/security" class="cap reveal" data-spotlight>
-        <span class="cap__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2.5 4 5.5v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10v-6l-8-3z" />
-            <path d="m9 12 2 2 4-4" />
-          </svg>
-        </span>
-        <h3>Security</h3>
-        <p>We try to break into your AI, apps and servers (safely, with your OK) to find weak spots first. Then we fix them, watch your systems day and night, and help you pass safety checks like Cyber Essentials.</p>
-        <span class="cap__arrow" aria-hidden="true">→</span>
-      </a>
-      <a href="/services/build-grow" class="cap reveal" data-spotlight>
-        <span class="cap__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2.5" y="4" width="19" height="13.5" rx="2" />
-            <path d="M2.5 8h19" />
-            <path d="M9 21h6" />
-            <path d="M12 17.5V21" />
-          </svg>
-        </span>
-        <h3>Websites, apps &amp; Google</h3>
-        <p>We still build websites, online shops, phone apps and office tools. And we help more people find you on Google.</p>
-        <span class="cap__arrow" aria-hidden="true">→</span>
-      </a>
-    </div>
-  </section>
-    <!-- PROCESS / APPROACH -->
-  <section class="process container reveal" id="process">
-    <div class="process__head">
-      <div>
-        <div class="section-eyebrow"><span class="dot"></span> How we work</div>
-        <h2>Five steps. No surprises.</h2>
+      <div class="services__grid">
+        <a href="/services/custom-ai" class="service-card service-card--ai reveal">
+          <div>
+            <div class="label">01 — AI made for you</div>
+            <h3>AI made for your business</h3>
+            <p>We add AI to the software you already use, or build a new web or phone app. It can run on your own computers or online, and we set it up to keep your AI bill low.</p>
+          </div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="ornament" aria-hidden="true"></div>
+        </a>
+        <a href="/services/security" class="service-card service-card--sec reveal">
+          <div>
+            <div class="label">02 — Security</div>
+            <h3>Find weak spots before hackers do</h3>
+            <p>We try to break into your AI, apps and servers (safely, with your OK) to find weak spots first. Then we fix them, watch your systems day and night, and help you pass safety checks like Cyber Essentials.</p>
+          </div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="ornament" aria-hidden="true"></div>
+        </a>
+        <a href="/services/build-grow" class="service-card service-card--web service-card--wide reveal">
+          <div>
+            <div class="label">03 — Websites, apps &amp; Google</div>
+            <h3>Websites and apps that get found</h3>
+            <p>We still build websites, online shops, phone apps and office tools. And we help more people find you on Google.</p>
+          </div>
+          <div class="arrow" aria-hidden="true">→</div>
+          <div class="ornament" aria-hidden="true"></div>
+        </a>
       </div>
-      <p>Every project follows the same five steps. You always know what is happening and what it costs.</p>
-    </div>
+    </section>
 
-    <ol class="process__list" data-process-timeline>
-      <span class="process__line" aria-hidden="true">
-        <span class="process__line-fill"></span>
-      </span>
+    <!-- WE ALSO HELP WITH: GOOGLE SEO -->
+    <section class="container reveal" id="seo">
+      <div class="extra-section">
+        <div>
+          <div class="section-eyebrow"><span class="dot"></span> We also help with</div>
+          <h2 class="section-title">Google SEO: we help people find you.</h2>
+          <p class="section-intro">A good website is only half the job. We help you show up higher on Google (this is called <em>SEO</em>) and turn visitors into enquiries, with reports you'll actually read.</p>
+          <a href="/services/build-grow#seo" class="btn btn--ghost">See SEO &amp; prices →</a>
+        </div>
+        <div class="extra-bullets">
+          <div class="extra-bullet"><span class="extra-tick" aria-hidden="true">✓</span><div><strong>Website check‑up</strong><p>A plain‑English report on what is holding your site back, and what we would do.</p></div></div>
+          <div class="extra-bullet"><span class="extra-tick" aria-hidden="true">✓</span><div><strong>Local search</strong><p>Your Google Business Profile, local listings and reviews, so people nearby find you first.</p></div></div>
+          <div class="extra-bullet"><span class="extra-tick" aria-hidden="true">✓</span><div><strong>Words &amp; content</strong><p>The words your customers really type into Google, turned into pages that show up.</p></div></div>
+          <div class="extra-bullet"><span class="extra-tick" aria-hidden="true">✓</span><div><strong>Google &amp; Facebook ads</strong><p>Paid ads on Google, and ads that remind past visitors about you. No agency markup.</p></div></div>
+        </div>
+      </div>
+    </section>
 
-      <li class="phase phase--01" data-phase data-spotlight>
-        <span class="phase__marker" aria-hidden="true">
-          <span class="phase__dot"></span>
-          <span class="phase__ring"></span>
-        </span>
-        <div class="phase__body">
-          <span class="phase__label">Phase one</span>
-          <h3>Assess</h3>
-          <p class="phase__subline">We learn about you first.</p>
+    <!-- HOW WE WORK -->
+    <section class="process container" id="process">
+      <div class="process__head reveal">
+        <div>
+          <div class="section-eyebrow"><span class="dot"></span> How we work</div>
+          <h2 class="section-title">Five steps. No surprises.</h2>
+        </div>
+        <p>Every project follows the same five steps. You always know what is happening and what it costs.</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="step reveal">
+          <div class="step__num">// 01 — Assess</div>
+          <h3>We learn about you first.</h3>
           <p>We look at your business, your data and your risks. You get a written plan and a fixed price, so you know the cost before we start.</p>
-          <ul>
-            <li>A chat with your team</li>
-            <li>What "success" looks like</li>
-            <li>Written plan &amp; fixed price</li>
-          </ul>
-        </div>
-      </li>
-
-      <li class="phase phase--02" data-phase data-spotlight>
-        <span class="phase__marker" aria-hidden="true">
-          <span class="phase__dot"></span>
-          <span class="phase__ring"></span>
-        </span>
-        <div class="phase__body">
-          <span class="phase__label">Phase two</span>
-          <h3>Pilot</h3>
-          <p class="phase__subline">One real task, working in weeks.</p>
+          <ul class="step__tags"><li>A chat with your team</li><li>What "success" looks like</li><li>Written plan &amp; fixed price</li></ul>
+        </li>
+        <li class="step reveal">
+          <div class="step__num">// 02 — Pilot</div>
+          <h3>One real task, working in weeks.</h3>
           <p>We pick one real job and make it work, usually in two to four weeks. You see it helping before you spend more.</p>
-          <ul>
-            <li>One real task, live</li>
-            <li>Weekly demos</li>
-            <li>You decide what comes next</li>
-          </ul>
-        </div>
-      </li>
-
-      <li class="phase phase--03" data-phase data-spotlight>
-        <span class="phase__marker" aria-hidden="true">
-          <span class="phase__dot"></span>
-          <span class="phase__ring"></span>
-        </span>
-        <div class="phase__body">
-          <span class="phase__label">Phase three</span>
-          <h3>Secure</h3>
-          <p class="phase__subline">We check it is safe.</p>
+          <ul class="step__tags"><li>One real task, live</li><li>Weekly demos</li><li>You decide what comes next</li></ul>
+        </li>
+        <li class="step reveal">
+          <div class="step__num">// 03 — Secure</div>
+          <h3>We check it is safe.</h3>
           <p>Before more people use it, our security team tries to break it. We add safety rules and make sure only the right people can get in.</p>
-          <ul>
-            <li>We try to hack it (safely)</li>
-            <li>Safety rules for the AI</li>
-            <li>Right access for the right people</li>
-          </ul>
-        </div>
-      </li>
-
-      <li class="phase phase--04" data-phase data-spotlight>
-        <span class="phase__marker" aria-hidden="true">
-          <span class="phase__dot"></span>
-          <span class="phase__ring"></span>
-        </span>
-        <div class="phase__body">
-          <span class="phase__label">Phase four</span>
-          <h3>Roll out</h3>
-          <p class="phase__subline">Your whole team gets it.</p>
+          <ul class="step__tags"><li>We try to hack it (safely)</li><li>Safety rules for the AI</li><li>Right access for the right people</li></ul>
+        </li>
+        <li class="step reveal">
+          <div class="step__num">// 04 — Roll out</div>
+          <h3>Your whole team gets it.</h3>
           <p>We connect it to the tools you already use, add more users and tasks, and train your team.</p>
-          <ul>
-            <li>Connected to your tools</li>
-            <li>Training for your team</li>
-            <li>Clear how‑to guides</li>
-          </ul>
-        </div>
-      </li>
-
-      <li class="phase phase--05" data-phase data-spotlight>
-        <span class="phase__marker" aria-hidden="true">
-          <span class="phase__dot"></span>
-          <span class="phase__ring"></span>
-        </span>
-        <div class="phase__body">
-          <span class="phase__label">Phase five</span>
-          <h3>Run</h3>
-          <p class="phase__subline">We keep it working.</p>
+          <ul class="step__tags"><li>Connected to your tools</li><li>Training for your team</li><li>Clear how‑to guides</li></ul>
+        </li>
+        <li class="step reveal">
+          <div class="step__num">// 05 — Run</div>
+          <h3>We keep it working.</h3>
           <p>We watch it day and night, update it and check its security, all for one flat monthly fee.</p>
-          <ul>
-            <li>Watched 24/7</li>
-            <li>Updates &amp; security checks</li>
-            <li>Monthly report in plain English</li>
-          </ul>
-        </div>
-      </li>
-    </ol>
+          <ul class="step__tags"><li>Watched 24/7</li><li>Updates &amp; security checks</li><li>Monthly report in plain English</li></ul>
+        </li>
+      </ol>
 
-    <!-- Customer assurances -->
-    <div class="assurances">
-      <div class="assurance">
-        <div class="assurance__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-            <path d="m9 12 2 2 4-4" />
-          </svg>
+      <div class="assurances">
+        <div class="assurance reveal">
+          <div class="assurance__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Fixed‑price quotes</h3>
+          <p>The price we give is the price you pay. No surprise bills.</p>
         </div>
-        <h4>Fixed‑price quotes</h4>
-        <p>The price we give is the price you pay. No surprise bills.</p>
-      </div>
-      <div class="assurance">
-        <div class="assurance__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="20 6 9 17 4 12" />
-          </svg>
+        <div class="assurance reveal">
+          <div class="assurance__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <h3>Your data stays yours</h3>
+          <p>Your AI runs where you choose: your own computers, your cloud, or trusted companies that do not keep your data.</p>
         </div>
-        <h4>Your data stays yours</h4>
-        <p>Your AI runs where you choose: your own computers, your cloud, or trusted companies that do not keep your data.</p>
-      </div>
-      <div class="assurance">
-        <div class="assurance__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
-            <circle cx="9" cy="7" r="4" />
-            <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
-            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-          </svg>
+        <div class="assurance reveal">
+          <div class="assurance__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3>You own everything</h3>
+          <p>The code, the accounts and the servers are all yours. No lock‑in. You can leave any time.</p>
         </div>
-        <h4>You own everything</h4>
-        <p>The code, the accounts and the servers are all yours. No lock‑in. You can leave any time.</p>
-      </div>
-      <div class="assurance">
-        <div class="assurance__icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-          </svg>
+        <div class="assurance reveal">
+          <div class="assurance__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+          <h3>One‑working‑day reply</h3>
+          <p>Email, call or message us. Someone replies within one working day, often within the hour.</p>
         </div>
-        <h4>One‑working‑day reply</h4>
-        <p>Email, call or message us. Someone replies within one working day, often within the hour.</p>
       </div>
-    </div>
-  </section>
-    <!-- CTA -->
-  <section class="container" id="contact">
-    <div class="cta-section reveal">
-      <div class="section-eyebrow"><span class="dot"></span> Get in touch</div>
-      <h2>Got something in mind?</h2>
-      <p>Tell us about it, even if it's only a rough idea. We'll reply within one working day with honest advice, a clear next step and a free quote.</p>
-      <div class="cta-section__actions">
-        <a href="/start" class="btn btn--primary">Contact us →</a>
-        <a href="mailto:hello@cybespoke.co.uk" class="btn btn--ghost">hello@cybespoke.co.uk</a>
+    </section>
+
+    <!-- GET IN TOUCH -->
+    <section class="container" id="contact">
+      <div class="page-cta reveal">
+        <div class="section-eyebrow"><span class="dot"></span> Get in touch</div>
+        <h2>Got something in mind?</h2>
+        <p>Tell us about it, even if it's only a rough idea. We'll reply within one working day with honest advice, a clear next step and a free quote.</p>
+        <div class="page-cta__actions">
+          <a href="/start" class="btn btn--primary">Contact us →</a>
+          <a href="mailto:hello@cybespoke.co.uk" class="btn btn--ghost">hello@cybespoke.co.uk</a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
+
   <footer class="footer">
-  <div class="container footer__grid">
-    <div>
-      <div class="footer__brand" aria-label="Cybespoke">
-        <img src="/files/cybespoke-full-fordark_1000.png" alt="Cybespoke" class="footer__logo footer__logo--dark" width="120" />
-        <img src="/files/cybespoke-full-forlight_1000.png" alt="Cybespoke" class="footer__logo footer__logo--light" width="120" />
+    <div class="container footer__grid">
+      <div>
+        <a href="/" class="nav__brand" aria-label="Cybespoke — home"><span class="logo" aria-hidden="true"></span> Cybespoke</a>
+        <p class="footer__lede">We build AI and custom software for your business, and keep it safe from hackers.</p>
+        <p class="footer__meta">Hours: 09:00 – 17:00, Mon – Fri (UK time)</p>
       </div>
-      <p class="footer__lede">We build AI and custom software for your business, and keep it safe from hackers.</p>
-      <p class="footer__meta">Hours: 09:00 – 17:00, Mon – Fri (UK time)</p>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/services/custom-ai">AI made for you</a></li>
+          <li><a href="/services/security">Security</a></li>
+          <li><a href="/services/build-grow">Websites, apps &amp; Google</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="/about">About</a></li>
+          <li><a href="/#contact">Contact</a></li>
+          <li><a href="/start">Start a project</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="/privacy">Privacy notice</a></li>
+          <li><a href="/cookies">Cookie policy</a></li>
+          <li><a href="/terms">Terms of use</a></li>
+          <li><a href="/accessibility">Accessibility</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h4>Services</h4>
-      <ul>
-        <li><a href="/services/custom-ai">AI made for you</a></li>
-        <li><a href="/services/security">Security</a></li>
-        <li><a href="/services/build-grow">Websites, apps &amp; Google</a></li>
-      </ul>
+    <div class="container footer__bottom">
+      <span>© <span data-year>2026</span> Cybespoke. All rights reserved.</span>
+      <span>Made in Belfast.</span>
     </div>
-    <div>
-      <h4>Studio</h4>
-      <ul>
-        <li><a href="/about">About</a></li>
-        <li><a href="/#contact">Contact</a></li>
-        <li><a href="/start">Start a project</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Legal</h4>
-      <ul>
-        <li><a href="/privacy">Privacy notice</a></li>
-        <li><a href="/cookies">Cookie policy</a></li>
-        <li><a href="/terms">Terms of use</a></li>
-        <li><a href="/accessibility">Accessibility</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="container footer__bottom">
-    <span>© <span data-year>2026</span> Cybespoke. All rights reserved.</span>
-    <span>Made in Belfast.</span>
-  </div>
-</footer>
+  </footer>
+
   <script src="/assets/js/global.js"></script>
-  <script src="/assets/js/script.js"></script>
 </body>
 </html>
